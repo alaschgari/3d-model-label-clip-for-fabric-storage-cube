@@ -7,7 +7,7 @@
 ![Label-Clip](label-clip.png)
 
 - Schild 74 × 16 mm, 1,2 mm dick, für 12-mm-Etikettenband (2 Zeilen)
-- Eine 8 mm breite Federzunge, 1,2 mm dick
+- Zwei Federzungen am linken und rechten Ende, je 4 mm breit und 1,2 mm dick
 - Ca. 1,6 cm³ Material
 
 ## Drucken

@@ -7,7 +7,7 @@ A 3D-printed clip with a label area that slides onto the top rim of a fabric sto
 ![Label clip](label-clip.png)
 
 - Label plate 74 × 16 mm, 1.2 mm thick, for 12 mm label tape (2 lines)
-- One spring tongue, 8 mm wide and 1.2 mm thick
+- Two spring tongues at the left and right ends, each 4 mm wide and 1.2 mm thick
 - About 1.6 cm³ of material
 
 ## Printing

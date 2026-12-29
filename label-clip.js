@@ -29,7 +29,7 @@ function earclip(p) {
 const HC = 16, TB = 1.2, N = 0.6, L = 74, G = 3.2, X0 = TB+G, X1 = X0+1.2;
 const A = [[X0,0.8],[X0+0.8,0],[X1,0],[X1,HC],[X0,HC],[X0,HC-T-0.6]]; // Schild
 const B = [[0,0],[TB,0],[TB,1-N],[TB+N,1],[TB+N,3.5],[TB,3.5+N],[TB,HC-T-0.6],[TB+0.6,HC-T],[X0-0.6,HC-T],[X0,HC-T-0.6],[X0,HC],[1.2,HC],[0,HC-1.2]]; // Zunge
-const U = [0,33,41,L], tongue = [false,true,false];
+const TW = 4, U = [0,TW,L-TW,L], tongue = [true,false,true]; // je eine Zunge am linken und rechten Ende
 const v = [], f = [], ids = new Map();
 const id = (p,u) => { const q = [u, p[0], HC-p[1]], k = q.join(); if (!ids.has(k)) { ids.set(k, v.length); v.push(q); } return ids.get(k); };
 const shared = (a,b) => (a[0]===X0 && b[0]===X0 && Math.min(a[1],b[1]) >= HC-T-0.6-1e-9) || false;
