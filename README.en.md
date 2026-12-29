@@ -14,7 +14,7 @@ A 3D-printed clip with a label area that slides onto the top rim of a fabric sto
 
 PETG, 0.2 mm layer height, 3 wall loops, no supports, 5 mm brim. Print it in the orientation stored in the 3MF file (top edge on the build plate).
 
-**Status:** The final version has not been test-printed yet. Its clamp differs from the test piece (thinner, shorter tongue and smaller catch).
+**Status:** The final version has been test-printed.
 
 ## Files
 

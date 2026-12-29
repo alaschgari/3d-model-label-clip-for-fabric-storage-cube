@@ -14,7 +14,7 @@
 
 PETG, 0,2 mm Schichthöhe, 3 Wandlinien, ohne Stützen, 5 mm Brim. So drucken, wie das Teil in der 3MF-Datei liegt (Oberkante auf dem Druckbett).
 
-**Status:** Die finale Version ist noch nicht probegedruckt. Ihre Klemme weicht vom Probestück ab (dünnere, kürzere Zunge, kleinere Rastnase).
+**Status:** Die finale Version ist probegedruckt.
 
 ## Dateien
 
